@@ -379,7 +379,7 @@ orden alfabetico empezando por 'Test.allTheThings() T-Shirt (Red) y termina en l
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| | Draft | N/A | | |
+| El producto se agrega correctamente al carrito y el contador visual se actualiza dependiendo de los artículos agregados. La URL cambia correctamente a `/cart.html` y el botón Continue Shopping regresa correctamente a la página de inventario `/inventory.html`. | Pass | N/A | 30/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -413,7 +413,7 @@ orden alfabetico empezando por 'Test.allTheThings() T-Shirt (Red) y termina en l
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| | Draft | N/A | | |
+| El producto es removido del carrito y su contador baja a 0 | Pass | N/A | 30/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -454,7 +454,7 @@ orden alfabetico empezando por 'Test.allTheThings() T-Shirt (Red) y termina en l
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| | Draft | N/A | | |
+| El flujo de checkout avanza correctamente: el formulario carga en `/checkout-step-one.html`, el resumen con subtotal y total se muestra en `/checkout-step-two.html`, y al hacer clic en Finish se redirige a `/checkout-complete.html` mostrando el mensaje: 'Thank you for your order!' | Pass | N/A | 30/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -494,7 +494,7 @@ orden alfabetico empezando por 'Test.allTheThings() T-Shirt (Red) y termina en l
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| | Draft | N/A | | |
+| Se muestra el mensaje: *'Error: Last Name is required'*. La URL permanece en `/checkout-step-one.html` | Pass | N/A | 30/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -534,7 +534,7 @@ orden alfabetico empezando por 'Test.allTheThings() T-Shirt (Red) y termina en l
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| | Draft | N/A | | |
+| Se muestra el mensaje: *'Error: First Name is required'*. La URL permanece en `/checkout-step-one.html` | Pass | N/A | 30/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -574,7 +574,7 @@ orden alfabetico empezando por 'Test.allTheThings() T-Shirt (Red) y termina en l
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| | Draft | N/A | | |
+| Se muestra el mensaje: *'Error: Postal Code is required'*. La URL permanece en `/checkout-step-one.html` | Pass | N/A | 30/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -582,10 +582,10 @@ orden alfabetico empezando por 'Test.allTheThings() T-Shirt (Red) y termina en l
 
 | Caso base | Usuario | Resultado Real | Estado | Defecto ID |
 | :--- | :--- | :--- | :--- | :--- |
-| TC-INV-001 | `problem_user` | | Draft | N/A |
-| TC-INV-002 | `problem_user` | | Draft | N/A |
-| TC-CAR-001 | `problem_user` | | Draft | N/A |
-| TC-CAR-002 | `problem_user` | | Draft | N/A |
-| TC-CHK-001 | `problem_user` | | Draft | N/A |
-| TC-CHK-002 | `problem_user` | | Draft | N/A |
+| TC-INV-001 | `problem_user` | Las imágenes de los productos no son correctas: se muestra la misma imagen para todos los productos en la URL `/inventory.html` | Failed | N/A |
+| TC-INV-002 | `problem_user` | Al seleccionar cualquier opción del menú de ordenamiento, el orden de los artículos no se actualiza. Esto sucede con todas las opciones, a excepción de la que carga por defecto (Name (A to Z)) | Failed | N/A |
+| TC-CAR-001 | `problem_user` | El producto se agrega correctamente al carrito y el contador visual se actualiza dependiendo de los artículos agregados. La URL cambia correctamente a `/cart.html` y el botón Continue Shopping regresa correctamente a la página de inventario `/inventory.html` | Pass | N/A |
+| TC-CAR-002 | `problem_user` | El producto es removido del carrito y su contador baja a 0 | Pass | N/A |
+| TC-CHK-001 | `problem_user` | En el campo **Last Name** no se puede escribir. Al intentar llenar los datos, el texto se ingresa automáticamente en el campo **First Name** | Failed | N/A |
+| TC-CHK-002 | `problem_user` | Se muestra el mensaje: *'Error: Last Name is required'*. La URL permanece en `/checkout-step-one.html` | Pass | N/A |
 
