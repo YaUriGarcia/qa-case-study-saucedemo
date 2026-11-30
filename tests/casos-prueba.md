@@ -43,7 +43,7 @@ antes del siguiente caso.
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| Inicio de sesión exitoso, la URL cambia a: `/inventory.html` y se muestran los productos | Pass | N/A | 20/11/2026 | Yair Uriel García González |
+| Inicio de sesión exitoso, la URL cambia a: `/inventory.html` y se muestran los productos | Passed | N/A | 20/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -79,7 +79,7 @@ antes del siguiente caso.
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| No inicia sesión, se muestra el mensaje "Sorry, this user has been locked out.", el usuario permanece en el login. | Pass | N/A | 20/11/2026 | Yair Uriel García González |
+| No inicia sesión, se muestra el mensaje "Sorry, this user has been locked out.", el usuario permanece en el login. | Passed | N/A | 20/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -115,8 +115,7 @@ antes del siguiente caso.
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| No se inicia sesión, se muestra el mensaje 'Username and password do not match any user in this service', 
-el usuario permanece en el login | Pass | N/A | 20/11/2026 | Yair Uriel García González |
+| No se inicia sesión, se muestra el mensaje 'Username and password do not match any user in this service', el usuario permanece en el login | Passed | N/A | 20/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -152,7 +151,7 @@ el usuario permanece en el login | Pass | N/A | 20/11/2026 | Yair Uriel García 
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| No se inicia sesión, se muestra el mensaje: 'Username is required', el usuario permanece en el login | Pass | N/A | 20/11/2026 | Yair Uriel García González |
+| No se inicia sesión, se muestra el mensaje: 'Username is required', el usuario permanece en el login | Passed | N/A | 20/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -188,7 +187,7 @@ el usuario permanece en el login | Pass | N/A | 20/11/2026 | Yair Uriel García 
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| No se inicia sesión, se muestra el mensaje: 'Password is required', el usuario permanece en el login | Pass | N/A | 20/11/2026 | Yair Uriel García González |
+| No se inicia sesión, se muestra el mensaje: 'Password is required', el usuario permanece en el login | Passed | N/A | 20/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -224,8 +223,7 @@ el usuario permanece en el login | Pass | N/A | 20/11/2026 | Yair Uriel García 
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| No se inicia sesión, se muestra el mensaje: 'Username and password do not match any user in this service', 
-el usuario permanece en el login | Pass | N/A | 20/11/2026 | Yair Uriel García González |
+| No se inicia sesión, se muestra el mensaje: 'Username and password do not match any user in this service', el usuario permanece en el login | Passed | N/A | 20/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -268,8 +266,7 @@ el usuario permanece en el login | Pass | N/A | 20/11/2026 | Yair Uriel García 
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| Cada producto cuenta con imagen, nombre, descripción y precio diferente, se puede consultar el detalle y el detalle coincide con la lista, la URL se actualiza
-dependiendo del producto y al regresar vuelve a `/inventory.html` | Pass | N/A | 20/11/2026 | Yair Uriel García González |
+| Cada producto cuenta con imagen, nombre, descripción y precio diferente, se puede consultar el detalle y el detalle coincide con la lista, la URL se actualiza dependiendo del producto y al regresar vuelve a `/inventory.html` | Passed | N/A | 20/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -294,7 +291,7 @@ dependiendo del producto y al regresar vuelve a `/inventory.html` | Pass | N/A |
 
 **Resultado Esperado:**
 
-- Los precios de los productos se muestran en orden ascendente (de menor a mayor). *(Ejemplo del estado actual (19/11/2026): empieza por la prenda infantil "Onesie" y termina en la "Fleece Jacket").
+- Los precios de los productos se muestran en orden ascendente (de menor a mayor). *(Ejemplo del estado actual (19/11/2026)*: empieza por la prenda infantil "Onesie" y termina en la "Fleece Jacket").
 - El menú de ordenamiento se actualiza y muestra la opción **Price (low to high)** seleccionada.
 
 **Postcondiciones:** El usuario permanece en la página de `/inventory.html` y debe seleccionar el ordenamiento nuevamente a **Name (A to Z)** para el próximo caso.
@@ -303,8 +300,7 @@ dependiendo del producto y al regresar vuelve a `/inventory.html` | Pass | N/A |
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| "El menú desplegable de ordenamiento abre correctamente, al seleccionar el ordenamiento se muestran los productos con menor precio empezando por 
-"Sauce Labs Onesie" y termina con el "Sauce Labs Fleece Jacket" | Pass | N/A | 20/11/2026 | Yair Uriel García González |
+| "El menú desplegable de ordenamiento abre correctamente, al seleccionar el ordenamiento se muestran los productos con menor precio empezando por "Sauce Labs Onesie" y termina con el "Sauce Labs Fleece Jacket" | Passed | N/A | 20/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -339,8 +335,7 @@ dependiendo del producto y al regresar vuelve a `/inventory.html` | Pass | N/A |
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| El menú desplegable de ordenamiento abre correctamente, al seleccionar el ordenamiento se muestran los productos por
-orden alfabetico empezando por 'Test.allTheThings() T-Shirt (Red) y termina en la "Sauce Labs Backpack' | Pass | N/A | 20/11/2026 | Yair Uriel García González |
+| El menú desplegable de ordenamiento abre correctamente, al seleccionar el ordenamiento se muestran los productos por orden alfabetico empezando por 'Test.allTheThings() T-Shirt (Red) y termina en la "Sauce Labs Backpack' | Passed | N/A | 20/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -379,7 +374,7 @@ orden alfabetico empezando por 'Test.allTheThings() T-Shirt (Red) y termina en l
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| El producto se agrega correctamente al carrito y el contador visual se actualiza dependiendo de los artículos agregados. La URL cambia correctamente a `/cart.html` y el botón Continue Shopping regresa correctamente a la página de inventario `/inventory.html`. | Pass | N/A | 30/11/2026 | Yair Uriel García González |
+| El producto se agrega correctamente al carrito y el contador visual se actualiza dependiendo de los artículos agregados. La URL cambia correctamente a `/cart.html` y el botón Continue Shopping regresa correctamente a la página de inventario `/inventory.html`. | Passed | N/A | 30/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -413,7 +408,7 @@ orden alfabetico empezando por 'Test.allTheThings() T-Shirt (Red) y termina en l
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| El producto es removido del carrito y su contador baja a 0 | Pass | N/A | 30/11/2026 | Yair Uriel García González |
+| El producto es removido del carrito y su contador baja a 0 | Passed | N/A | 30/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -454,7 +449,7 @@ orden alfabetico empezando por 'Test.allTheThings() T-Shirt (Red) y termina en l
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| El flujo de checkout avanza correctamente: el formulario carga en `/checkout-step-one.html`, el resumen con subtotal y total se muestra en `/checkout-step-two.html`, y al hacer clic en Finish se redirige a `/checkout-complete.html` mostrando el mensaje: 'Thank you for your order!' | Pass | N/A | 30/11/2026 | Yair Uriel García González |
+| El flujo de checkout avanza correctamente: el formulario carga en `/checkout-step-one.html`, el resumen con subtotal y total se muestra en `/checkout-step-two.html`, y al hacer clic en Finish se redirige a `/checkout-complete.html` mostrando el mensaje: 'Thank you for your order!' | Passed | N/A | 30/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -494,7 +489,7 @@ orden alfabetico empezando por 'Test.allTheThings() T-Shirt (Red) y termina en l
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| Se muestra el mensaje: *'Error: Last Name is required'*. La URL permanece en `/checkout-step-one.html` | Pass | N/A | 30/11/2026 | Yair Uriel García González |
+| Se muestra el mensaje: *'Error: Last Name is required'*. La URL permanece en `/checkout-step-one.html` | Passed | N/A | 30/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -534,7 +529,7 @@ orden alfabetico empezando por 'Test.allTheThings() T-Shirt (Red) y termina en l
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| Se muestra el mensaje: *'Error: First Name is required'*. La URL permanece en `/checkout-step-one.html` | Pass | N/A | 30/11/2026 | Yair Uriel García González |
+| Se muestra el mensaje: *'Error: First Name is required'*. La URL permanece en `/checkout-step-one.html` | Passed | N/A | 30/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -574,7 +569,7 @@ orden alfabetico empezando por 'Test.allTheThings() T-Shirt (Red) y termina en l
 
 | Resultado Real | Estado | Defecto ID | Fecha | Ejecutado por |
 | :--- | :--- | :--- | :--- | :--- |
-| Se muestra el mensaje: *'Error: Postal Code is required'*. La URL permanece en `/checkout-step-one.html` | Pass | N/A | 30/11/2026 | Yair Uriel García González |
+| Se muestra el mensaje: *'Error: Postal Code is required'*. La URL permanece en `/checkout-step-one.html` | Passed | N/A | 30/11/2026 | Yair Uriel García González |
 
 ---
 
@@ -582,10 +577,10 @@ orden alfabetico empezando por 'Test.allTheThings() T-Shirt (Red) y termina en l
 
 | Caso base | Usuario | Resultado Real | Estado | Defecto ID |
 | :--- | :--- | :--- | :--- | :--- |
-| TC-INV-001 | `problem_user` | Las imágenes de los productos no son correctas: se muestra la misma imagen para todos los productos en la URL `/inventory.html` | Failed | N/A |
-| TC-INV-002 | `problem_user` | Al seleccionar cualquier opción del menú de ordenamiento, el orden de los artículos no se actualiza. Esto sucede con todas las opciones, a excepción de la que carga por defecto (Name (A to Z)) | Failed | N/A |
-| TC-CAR-001 | `problem_user` | El producto se agrega correctamente al carrito y el contador visual se actualiza dependiendo de los artículos agregados. La URL cambia correctamente a `/cart.html` y el botón Continue Shopping regresa correctamente a la página de inventario `/inventory.html` | Pass | N/A |
-| TC-CAR-002 | `problem_user` | El producto es removido del carrito y su contador baja a 0 | Pass | N/A |
-| TC-CHK-001 | `problem_user` | En el campo **Last Name** no se puede escribir. Al intentar llenar los datos, el texto se ingresa automáticamente en el campo **First Name** | Failed | N/A |
-| TC-CHK-002 | `problem_user` | Se muestra el mensaje: *'Error: Last Name is required'*. La URL permanece en `/checkout-step-one.html` | Pass | N/A |
+| TC-INV-001 | `problem_user` | Las imágenes de los productos no son correctas: se muestra la misma imagen para todos los productos en la URL `/inventory.html` | Failed | BUG-INV-004 |
+| TC-INV-002 | `problem_user` | Al seleccionar cualquier opción del menú de ordenamiento, el orden de los artículos no se actualiza. Esto sucede con todas las opciones, a excepción de la que carga por defecto (Name (A to Z)) | Failed | BUG-INV-005 |
+| TC-CAR-001 | `problem_user` | El producto se agrega correctamente al carrito y el contador visual se actualiza dependiendo de los artículos agregados. La URL cambia correctamente a `/cart.html` y el botón Continue Shopping regresa correctamente a la página de inventario `/inventory.html` | Passed | N/A |
+| TC-CAR-002 | `problem_user` | El producto es removido del carrito y su contador baja a 0 | Passed | N/A |
+| TC-CHK-001 | `problem_user` | En el campo **Last Name** no se puede escribir. Al intentar llenar los datos, el texto se ingresa automáticamente en el campo **First Name** | Failed | BUG-CHK-003 |
+| TC-CHK-002 | `problem_user` | Se muestra el mensaje: *'Error: Last Name is required'*. La URL permanece en `/checkout-step-one.html` | Passed | N/A |
 
